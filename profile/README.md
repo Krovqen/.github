@@ -1,12 +1,50 @@
-## Hi there 👋
 
-<!--
+<div align="center">
 
-**Here are some ideas to get you started:**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,100:25104A&height=180&section=header&text=KROVQEN&fontSize=55&fontColor=FFFFFF&fontAlignY=45&desc=Think.%20Build.%20Evolve.&descSize=16&descColor=B9A0FF&descAlignY=72" width="100%" />
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### Independent Technology & Software Development
+
+Building meaningful digital experiences through engineering, creativity, and innovation.
+
+[![GitHub](https://img.shields.io/badge/GitHub-KROVQEN-18181B?style=flat-square&logo=github)](https://github.com/KROVQEN)
+[![Open Source](https://img.shields.io/badge/Open%20Source-8B5CF6?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://github.com/KROVQEN)
+
+</div>
+
+---
+
+## About
+
+**KROVQEN** is an independent technology organization focused on developing modern software, innovative applications, and digital solutions.
+
+We turn ideas into practical products through thoughtful engineering and continuous improvement.
+
+## Focus Areas
+
+| Area | Focus |
+|---|---|
+| Software Engineering | Reliable software solutions |
+| App Development | Modern Android applications |
+| Web Development | Responsive digital experiences |
+| Open Source | Community-driven projects |
+| Creative Technology | Design meets engineering |
+
+## Our Principles
+
+- **Innovation** — Explore new possibilities.
+- **Quality** — Build with purpose and precision.
+- **Simplicity** — Keep things efficient and intuitive.
+- **Evolution** — Learn, improve, and move forward.
+
+---
+
+<div align="center">
+
+### KROVQEN
+
+**Think. Build. Evolve.**
+
+<sub>Independent by vision. Driven by innovation.</sub>
+
+</div>
